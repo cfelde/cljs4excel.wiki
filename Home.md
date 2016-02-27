@@ -7,5 +7,5 @@ Where is further information about the functions to interact with excel, such as
 How to add my own Clojure namespace and functions in the new namespace?
 
 I guess that one can add namespace in the src/cljs4excel hierarchy. Then one may need to perform the building process again:
-`lein cljsbuild once`
-    `lein resource`
+`lein cljsbuild once
+ lein resource`
