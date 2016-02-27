@@ -4,7 +4,7 @@ Here are some information to help to use cljs4excel.
 
 Where is further information about the functions to interact with excel, such as `get-selection`?
 
-How to add my own Clojure namespace and functions in the new namespace?
+How to add my own Clojure namespace and functions in the new namespace to process data in excel?
 
 I guess that one can add namespace in the src/cljs4excel hierarchy. Then one may need to perform the building process again:
   
