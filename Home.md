@@ -14,3 +14,5 @@ I guess that one can add namespace in the src/cljs4excel hierarchy. Then one may
 `lein cljsbuild once`
   
 `lein resource`
+  
+Here is an example, <to be provided>
