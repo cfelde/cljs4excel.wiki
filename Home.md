@@ -38,7 +38,7 @@ Here is the screen when it worked:
 There are brief description at https://www.cljs4excel.com/
 But it may not be detailed enough.
   
-Based on the illustration at the above link, `get-selection` gets the content of the selected cells into a matrix (a vector of vectors, where the outer vector are for the rows, that each element is a row.), it passes the matrix to a function `fn`, which can perform transformation on the content. `get-selection` return nil, it produces side effect through the function, `fn`. 
+Based on the illustration at the above link, `get-selection` gets the content of the selected cells into a matrix (a vector of vectors, where the outer vector are for the rows, that each element is a row, as a (inner) vector.), it passes the matrix to the function `fn`, which can perform transformation on the content. `get-selection` return nil, it produces side effect through the function, `fn`. Thus `fn` should provide the required transformation, and may need to create desired side effect to the excel, or to the other environment.
 
 ## How to add my own Clojure namespace and functions in the new namespace to process data in excel?
 
