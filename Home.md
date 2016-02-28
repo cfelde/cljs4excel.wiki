@@ -11,13 +11,14 @@ After inserting app, you might see the text "cljs4excel" (where "OfficeApp2" is 
 at the right panel next to the spreadsheet, underneath the text, in the same panel, you might see blank white area, but not prompt at all, and you might not enter any text there.
 
 Here is a solution to the problem:
+
 1. Try installation. 
 
 2. After completing the installation including adding the task pane to excel, 
 restart excel, create a new file, and insert an application.
 When loading, it might complaint:
 
-"To help protect your security, your web browser has restricted this file from showing active content that could access your computer. Click here for options..."
+> "To help protect your security, your web browser has restricted this file from showing active content that could access your computer. Click here for options..."
 
 3. Click the error message prompt to enable the access. initially, it might not work still with the blank at the scratch editor.
 
