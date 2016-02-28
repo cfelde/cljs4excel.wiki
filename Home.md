@@ -10,6 +10,8 @@ If you follow the instruction at https://www.cljs4excel.com/
 After inserting app, you might see the text "cljs4excel" (where "OfficeApp2" is in the illustration at the web page: https://www.cljs4excel.com/)
 at the right panel next to the spreadsheet, underneath the text, in the same panel, you might see blank white area, but not prompt at all, and you might not enter any text there.
 
+This problem might happen with Excel 2013 and Windows 7 combination. 
+
 Here is a solution to the problem:
 
 1. Try local installation. Starting with `git clone https://github.com/cfelde/cljs4excel` then follow README.md in the repository.
