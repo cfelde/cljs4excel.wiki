@@ -29,7 +29,7 @@ cljs4excel ready.."
 BANG! It worked. You will see the scratch editor in dark black background.
 
 Here is the screen when it worked:
-![The screen shot when cljs4excel start working](file:///D:/yushen/dev/clojurescript/clojurescript-temp/cljs4excel/src-resource/img/cljs4excel-working.PNG)
+<to be provided>
 
 ## Where is further information about the functions to interact with excel, such as `get-selection`?
   
