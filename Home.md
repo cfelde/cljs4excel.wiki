@@ -4,6 +4,31 @@ Here are some information or questions about how to use cljs4excel.
 
 ## Resolution of the problem: not seeing ClojureScript REPL prompt
 
+Here is the description of the problem:
+
+If you follow the instruction at https://www.cljs4excel.com/
+After inserting app, you might see the text "cljs4excel" (where "OfficeApp2" is in the illustration at the web page: https://www.cljs4excel.com/)
+at the right panel next to the spreadsheet, underneath the text, in the same panel, you might see blank white area, but not prompt at all, and you might not enter any text there.
+
+Here is a solution to the problem:
+1. Try installation. 
+
+2. After completing the installation including adding the task pane to excel, 
+restart excel, create a new file, and insert an application.
+When loading, it might complaint:
+
+"To help protect your security, your web browser has restricted this file from showing active content that could access your computer. Click here for options..."
+
+Click the error message prompt to enable the access. initially, it might not work still with the blank at the scratch editor.
+
+Then you can save the new file, and re-open the saved file, the second time it prompts with the same error message of security warning, you can click and enabled starting ActvieX access, then with a few carriage returns, then you may see message of 
+"Loading cljs4excel..
+cljs4excel ready.."
+
+BANG! It worked. You will see the scratch editor in dark black background.
+
+Here is the screen when it worked:
+
 ## Where is further information about the functions to interact with excel, such as `get-selection`?
   
 There are brief description at https://www.cljs4excel.com/
