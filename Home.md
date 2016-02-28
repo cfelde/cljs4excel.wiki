@@ -12,13 +12,13 @@ at the right panel next to the spreadsheet, underneath the text, in the same pan
 
 Here is a solution to the problem:
 
-1. Try installation. 
+1. Try local installation. Starting with `git clone https://github.com/cfelde/cljs4excel` then follow README.md in the repository.
 
 2. After completing the installation including adding the task pane to excel, 
 restart excel, create a new file, and insert an application.
 When loading, it might complaint:
 
-> "To help protect your security, your web browser has restricted this file from showing active content that could access your computer. Click here for options..."
+    > "To help protect your security, your web browser has restricted this file from showing active content that could access your computer. Click here for options..."
 
 3. Click the error message prompt to enable the access. initially, it might not work still with the blank at the scratch editor.
 
