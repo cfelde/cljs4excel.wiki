@@ -19,9 +19,9 @@ When loading, it might complaint:
 
 "To help protect your security, your web browser has restricted this file from showing active content that could access your computer. Click here for options..."
 
-Click the error message prompt to enable the access. initially, it might not work still with the blank at the scratch editor.
+3. Click the error message prompt to enable the access. initially, it might not work still with the blank at the scratch editor.
 
-Then you can save the new file, and re-open the saved file, the second time it prompts with the same error message of security warning, you can click and enabled starting ActvieX access, then with a few carriage returns, then you may see message of 
+4. Then you can save the new file, and re-open the saved file, the second time it prompts with the same error message of security warning, you can click and enabled starting ActvieX access, then with a few carriage returns, then you may see message of 
 "Loading cljs4excel..
 cljs4excel ready.."
 
